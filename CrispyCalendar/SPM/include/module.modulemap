@@ -1,0 +1,10 @@
+module CrispyCalendarObjC {
+	header "../../Model/CPCCalendarUnitsStorage.h"
+	header "../../Model/CPCCalendarUnitSymbolStyle.h"
+	header "../../View/CPCDayCellRenderer.h"
+	header "../../View/CPCDayCellState.h"
+	header "../../View/CPCViewSelection.h"
+	header "../../View/CPCViewTitleStyle.h"
+
+	export *
+}

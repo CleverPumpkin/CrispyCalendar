@@ -53,6 +53,13 @@ Then, run the following command:
 
 ```$ pod install```
 
+### Swift Package Manager
+
+Add the package in Xcode via File → Add Package Dependencies, or to the `dependencies` of your `Package.swift`:
+```swift
+.package(url: "https://github.com/CleverPumpkin/crispycalendar.git", from: "1.0.11")
+```
+
 ### Manual
 
 Open [Demo project](CrispyCalendar.xcodeproj) in Xcode and build `CrispyCalendar` framework target.
